@@ -1,0 +1,53 @@
+{
+  "quality": {
+    "raw_rows": 541909,
+    "rows_without_customer": 135080,
+    "cancellation_rows": 9288,
+    "clean_rows": 391148,
+    "customers": 4334,
+    "orders": 16678,
+    "new_customers_with_90d_followup": 2484
+  },
+  "repeat_after_order": {
+    "1": 0.4074,
+    "2": 0.5924,
+    "3": 0.6967,
+    "4": 0.809,
+    "5": 0.8908
+  },
+  "median_days_to_second": 41.0,
+  "middle_half_days": [
+    22.0,
+    63.0
+  ],
+  "first_order_value": {
+    "lowest_quarter": 0.3317,
+    "highest_quarter": 0.4831,
+    "diff": 0.15136876006441224,
+    "low": 0.09736752833109391,
+    "high": 0.20536999179773058,
+    "p_value": 5.6850963770302174e-08
+  },
+  "ab_day1": {
+    "diff": -0.005905169787341458,
+    "low": -0.012392558656738065,
+    "high": 0.0005822190820551484,
+    "p_value": 0.07440965529691913
+  },
+  "ab_day7": {
+    "diff": -0.008201298315205913,
+    "low": -0.01328164577146224,
+    "high": -0.003120950858949586,
+    "p_value": 0.001554249975614329
+  },
+  "ab_split_check_p": 0.008607987810836262,
+  "new_customers_per_month": 304,
+  "experiment_users_per_group": {
+    "0.05": 1540,
+    "0.1": 389
+  },
+  "experiment_months": {
+    "0.05": 10.1,
+    "0.1": 2.6
+  }
+}
